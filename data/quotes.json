@@ -1,375 +1,375 @@
 {
-  "session_date": "2026-12-08",
+  "session_date": "2026-12-09",
   "quotes": {
-    "otc:5483": {
-      "price": 143.0,
-      "previous_close": 140.0,
-      "change": 2.1428571428571352,
-      "timestamp": "2026-12-08T13:30:00+08:00",
+    "otc:3081": {
+      "price": 1695.0,
+      "previous_close": 1655.0,
+      "change": 2.4169184290030232,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:3529": {
+      "price": 3115.0,
+      "previous_close": 2950.0,
+      "change": 5.59322033898304,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:3624": {
+      "price": 93.2,
+      "previous_close": 93.2,
+      "change": 0.0,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:5274": {
+      "price": 11435.0,
+      "previous_close": 11215.0,
+      "change": 1.961658493089602,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "TPEx OpenAPI",
       "time_kind": "official_close"
     },
     "otc:5347": {
-      "price": 117.5,
-      "previous_close": 116.0,
-      "change": 1.2931034482758674,
-      "timestamp": "2026-12-08T13:30:00+08:00",
+      "price": 115.5,
+      "previous_close": 117.5,
+      "change": -1.7021276595744705,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:5483": {
+      "price": 142.0,
+      "previous_close": 143.0,
+      "change": -0.6993006993006978,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:6223": {
+      "price": 4020.0,
+      "previous_close": 4225.0,
+      "change": -4.852071005917158,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:6274": {
+      "price": 651.0,
+      "previous_close": 693.0,
+      "change": -6.060606060606055,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:6488": {
+      "price": 530.0,
+      "previous_close": 541.0,
+      "change": -2.0332717190388205,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
+    },
+    "otc:6510": {
+      "price": 2280.0,
+      "previous_close": 2345.0,
+      "change": -2.771855010660984,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "TPEx OpenAPI",
       "time_kind": "official_close"
     },
     "tse:3653": {
-      "price": 4685.0,
-      "previous_close": 4590.0,
-      "change": 2.0697167755991286,
-      "timestamp": "2026-12-08T12:14:25+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
-    },
-    "otc:5274": {
-      "price": 11215.0,
-      "previous_close": 10955.0,
-      "change": 2.373345504335922,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
-    },
-    "tse:6442": {
-      "price": 976.0,
-      "previous_close": 1005.0,
-      "change": -2.8855721393034828,
-      "timestamp": "2026-12-08T12:15:49+08:00",
+      "price": 4640.0,
+      "previous_close": 4880.0,
+      "change": -4.918032786885251,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2301": {
-      "price": 208.5,
-      "previous_close": 206.0,
-      "change": 1.2135922330097193,
-      "timestamp": "2026-12-08T12:15:49+08:00",
+      "price": 208.0,
+      "previous_close": 210.0,
+      "change": -0.952380952380949,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3443": {
-      "price": 6290.0,
-      "previous_close": 6460.0,
-      "change": -2.631578947368418,
-      "timestamp": "2026-12-08T12:15:50+08:00",
+      "price": 6695.0,
+      "previous_close": 6390.0,
+      "change": 4.773082942097018,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
-    "otc:3624": {
-      "price": 93.2,
-      "previous_close": 91.5,
-      "change": 1.857923497267766,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
+    "tse:6442": {
+      "price": 1000.0,
+      "previous_close": 990.0,
+      "change": 1.0101010101010166,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "nStock",
+      "time_kind": "page_update"
     },
     "tse:6770": {
-      "price": 50.3,
-      "previous_close": 49.55,
-      "change": 1.5136226034308864,
-      "timestamp": "2026-12-08T12:16:01+08:00",
+      "price": 50.1,
+      "previous_close": 51.2,
+      "change": -2.1484375,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
-    "otc:3529": {
-      "price": 2950.0,
-      "previous_close": 2850.0,
-      "change": 3.5087719298245723,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
-    },
     "tse:1303": {
-      "price": 233.0,
-      "previous_close": 237.0,
-      "change": -1.6877637130801704,
-      "timestamp": "2026-12-08T12:16:00+08:00",
+      "price": 239.0,
+      "previous_close": 233.5,
+      "change": 2.3554603854389677,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2408": {
-      "price": 325.5,
-      "previous_close": 334.0,
-      "change": -2.5449101796407136,
-      "timestamp": "2026-12-08T12:16:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
-    },
-    "tse:2383": {
-      "price": 3940.0,
-      "previous_close": 4025.0,
-      "change": -2.111801242236022,
-      "timestamp": "2026-12-08T12:16:09+08:00",
+      "price": 314.5,
+      "previous_close": 328.5,
+      "change": -4.26179604261796,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:8046": {
-      "price": 655.0,
-      "previous_close": 675.0,
-      "change": -2.9629629629629672,
-      "timestamp": "2026-12-08T12:16:01+08:00",
+      "price": 649.0,
+      "previous_close": 663.0,
+      "change": -2.1116138763197623,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3532": {
-      "price": 182.5,
+      "price": 181.5,
       "previous_close": 184.5,
-      "change": -1.0840108401083959,
-      "timestamp": "2026-12-08T12:16:10+08:00",
+      "change": -1.6260162601625994,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
-    "otc:6274": {
-      "price": 693.0,
-      "previous_close": 746.0,
-      "change": -7.104557640750675,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
+    "tse:2383": {
+      "price": 3915.0,
+      "previous_close": 3980.0,
+      "change": -1.633165829145733,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "nStock",
+      "time_kind": "page_update"
     },
     "tse:2308": {
-      "price": 1050.0,
-      "previous_close": 1080.0,
-      "change": -2.777777777777779,
-      "timestamp": "2026-12-08T12:16:10+08:00",
+      "price": 1040.0,
+      "previous_close": 1075.0,
+      "change": -3.2558139534883734,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2330": {
-      "price": 2125.0,
-      "previous_close": 2140.0,
-      "change": -0.7009345794392496,
-      "timestamp": "2026-12-08T12:16:10+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
-    },
-    "tse:2327": {
-      "price": 355.5,
-      "previous_close": 360.5,
-      "change": -1.386962552011095,
-      "timestamp": "2026-12-08T12:16:20+08:00",
+      "price": 2120.0,
+      "previous_close": 2130.0,
+      "change": -0.46948356807511304,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3008": {
-      "price": 4195.0,
-      "previous_close": 4105.0,
-      "change": 2.192448233861155,
-      "timestamp": "2026-12-08T12:16:13+08:00",
+      "price": 4290.0,
+      "previous_close": 4230.0,
+      "change": 1.4184397163120588,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "nStock",
+      "time_kind": "page_update"
+    },
+    "tse:2327": {
+      "price": 356.0,
+      "previous_close": 358.0,
+      "change": -0.5586592178770999,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3167": {
-      "price": 628.0,
-      "previous_close": 640.0,
-      "change": -1.8750000000000044,
-      "timestamp": "2026-12-08T12:16:20+08:00",
+      "price": 618.0,
+      "previous_close": 632.0,
+      "change": -2.215189873417722,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3017": {
-      "price": 2555.0,
-      "previous_close": 2570.0,
-      "change": -0.5836575875486361,
-      "timestamp": "2026-12-08T12:16:16+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
-    },
-    "tse:6805": {
-      "price": 1570.0,
-      "previous_close": 1710.0,
-      "change": -8.187134502923977,
-      "timestamp": "2026-12-08T12:16:19+08:00",
+      "price": 2545.0,
+      "previous_close": 2615.0,
+      "change": -2.6768642447418722,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2059": {
-      "price": 6470.0,
-      "previous_close": 6555.0,
-      "change": -1.2967200610221163,
-      "timestamp": "2026-12-08T12:16:20+08:00",
+      "price": 6390.0,
+      "previous_close": 6545.0,
+      "change": -2.3682200152788435,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
-    "otc:6223": {
-      "price": 4225.0,
-      "previous_close": 4460.0,
-      "change": -5.269058295964124,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
-    },
-    "tse:3036": {
-      "price": 162.0,
-      "previous_close": 162.5,
-      "change": -0.3076923076923088,
-      "timestamp": "2026-12-08T12:16:16+08:00",
+    "tse:6805": {
+      "price": 1560.0,
+      "previous_close": 1620.0,
+      "change": -3.703703703703709,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3189": {
-      "price": 494.5,
-      "previous_close": 520.0,
-      "change": -4.903846153846159,
-      "timestamp": "2026-12-08T12:16:30+08:00",
+      "price": 483.0,
+      "previous_close": 500.0,
+      "change": -3.400000000000003,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "nStock",
+      "time_kind": "page_update"
+    },
+    "tse:3036": {
+      "price": 160.0,
+      "previous_close": 163.0,
+      "change": -1.8404907975460127,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3037": {
-      "price": 666.0,
-      "previous_close": 710.0,
-      "change": -6.197183098591552,
-      "timestamp": "2026-12-08T12:16:30+08:00",
+      "price": 670.0,
+      "previous_close": 677.0,
+      "change": -1.0339734121122546,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3406": {
-      "price": 680.0,
-      "previous_close": 702.0,
-      "change": -3.1339031339031376,
-      "timestamp": "2026-12-08T12:16:30+08:00",
+      "price": 686.0,
+      "previous_close": 692.0,
+      "change": -0.8670520231213841,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
-    },
-    "otc:6488": {
-      "price": 541.0,
-      "previous_close": 533.0,
-      "change": 1.5009380863039379,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
     },
     "tse:3026": {
-      "price": 390.5,
-      "previous_close": 419.5,
-      "change": -6.912991656734202,
-      "timestamp": "2026-12-08T12:16:29+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
-    },
-    "otc:6510": {
-      "price": 2345.0,
-      "previous_close": 2375.0,
-      "change": -1.2631578947368438,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
-    },
-    "tse:6669": {
-      "price": 1495.0,
-      "previous_close": 1440.0,
-      "change": 3.819444444444442,
-      "timestamp": "2026-12-08T12:16:40+08:00",
+      "price": 384.0,
+      "previous_close": 394.0,
+      "change": -2.538071065989844,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3231": {
-      "price": 158.5,
-      "previous_close": 157.0,
-      "change": 0.9554140127388644,
-      "timestamp": "2026-12-08T12:16:40+08:00",
+      "price": 155.5,
+      "previous_close": 159.0,
+      "change": -2.2012578616352196,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2454": {
-      "price": 3740.0,
-      "previous_close": 3725.0,
-      "change": 0.402684563758382,
-      "timestamp": "2026-12-08T12:16:39+08:00",
+      "price": 3605.0,
+      "previous_close": 3775.0,
+      "change": -4.503311258278142,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
-    "otc:3081": {
-      "price": 1655.0,
+    "tse:6669": {
+      "price": 1485.0,
       "previous_close": 1505.0,
-      "change": 9.966777408637872,
-      "timestamp": "2026-12-08T13:30:00+08:00",
-      "source": "TPEx OpenAPI",
-      "time_kind": "official_close"
-    },
-    "tse:6213": {
-      "price": 508.0,
-      "previous_close": 528.0,
-      "change": -3.7878787878787845,
-      "timestamp": "2026-12-08T12:16:22+08:00",
+      "change": -1.3289036544850474,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2303": {
-      "price": 87.8,
-      "previous_close": 87.1,
-      "change": 0.8036739380022917,
-      "timestamp": "2026-12-08T12:16:40+08:00",
+      "price": 86.5,
+      "previous_close": 88.9,
+      "change": -2.699662542182235,
+      "timestamp": "2026-12-09T13:30:00+08:00",
+      "source": "nStock",
+      "time_kind": "page_update"
+    },
+    "tse:6213": {
+      "price": 524.0,
+      "previous_close": 514.0,
+      "change": 1.9455252918287869,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2492": {
-      "price": 227.5,
-      "previous_close": 235.0,
-      "change": -3.1914893617021267,
-      "timestamp": "2026-12-08T12:16:40+08:00",
+      "price": 228.5,
+      "previous_close": 231.0,
+      "change": -1.0822510822510845,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:4958": {
-      "price": 361.5,
+      "price": 354.5,
       "previous_close": 366.0,
-      "change": -1.2295081967213073,
-      "timestamp": "2026-12-08T12:16:39+08:00",
+      "change": -3.1420765027322384,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2344": {
       "price": 109.0,
-      "previous_close": 116.0,
-      "change": -6.034482758620685,
-      "timestamp": "2026-12-08T12:16:51+08:00",
+      "previous_close": 111.0,
+      "change": -1.8018018018018056,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:6446": {
-      "price": 1310.0,
-      "previous_close": 1240.0,
-      "change": 5.645161290322576,
-      "timestamp": "2026-12-08T12:16:50+08:00",
+      "price": 1280.0,
+      "previous_close": 1315.0,
+      "change": -2.6615969581749055,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:3665": {
-      "price": 1410.0,
-      "previous_close": 1500.0,
-      "change": -6.000000000000005,
-      "timestamp": "2026-12-08T12:16:51+08:00",
+      "price": 1445.0,
+      "previous_close": 1440.0,
+      "change": 0.3472222222222321,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:2368": {
-      "price": 772.0,
-      "previous_close": 782.0,
-      "change": -1.2787723785166238,
-      "timestamp": "2026-12-08T12:16:50+08:00",
+      "price": 744.0,
+      "previous_close": 787.0,
+      "change": -5.463786531130877,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:7769": {
-      "price": 2965.0,
-      "previous_close": 3040.0,
-      "change": -2.4671052631578982,
-      "timestamp": "2026-12-08T12:16:38+08:00",
+      "price": 2990.0,
+      "previous_close": 3020.0,
+      "change": -0.9933774834437137,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     },
     "tse:8996": {
-      "price": 1190.0,
-      "previous_close": 1190.0,
-      "change": 0.0,
-      "timestamp": "2026-12-08T12:16:31+08:00",
+      "price": 1220.0,
+      "previous_close": 1205.0,
+      "change": 1.2448132780082943,
+      "timestamp": "2026-12-09T13:30:00+08:00",
       "source": "nStock",
       "time_kind": "page_update"
     }
   },
   "revision": 2,
-  "generated_at": "2026-12-08T19:46:44.711342+08:00"
+  "generated_at": "2026-12-09T20:32:39.994533+08:00"
 }
