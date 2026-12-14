@@ -1281,8 +1281,8 @@
     }
   ],
   "holdings_check": {
-    "day": "2026-12-12",
-    "checked_at": "2026-12-12T00:14:30.626032+08:00",
+    "day": "2026-12-14",
+    "checked_at": "2026-12-14T09:13:42.871215+08:00",
     "results": [
       {
         "name": "元大店頭",
@@ -1358,9 +1358,8 @@
       },
       {
         "name": "統一奔騰",
-        "status": "unchanged",
-        "previous_count": 10,
-        "current_count": 10
+        "status": "failed",
+        "reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       },
       {
         "name": "統一黑馬",
