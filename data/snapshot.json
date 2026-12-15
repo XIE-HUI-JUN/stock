@@ -6,141 +6,141 @@
       "holdings": [
         {
           "name": "中美晶",
-          "weight": 8.3,
+          "weight": 8.51,
           "key": "otc:5483",
           "code": "5483"
         },
         {
-          "name": "信驊",
-          "weight": 7.64,
-          "key": "otc:5274",
-          "code": "5274"
-        },
-        {
           "name": "旺矽",
-          "weight": 7.52,
+          "weight": 8.43,
           "key": "otc:6223",
           "code": "6223"
         },
         {
           "name": "台積電",
-          "weight": 6.44,
+          "weight": 7.41,
           "key": "tse:2330",
           "code": "2330"
         },
         {
-          "name": "台燿",
-          "weight": 6.05,
-          "key": "otc:6274",
-          "code": "6274"
+          "name": "信驊",
+          "weight": 6.04,
+          "key": "otc:5274",
+          "code": "5274"
         },
         {
           "name": "精測",
-          "weight": 5.06,
+          "weight": 5.59,
           "key": "otc:6510",
           "code": "6510"
         },
         {
-          "name": "聯電",
-          "weight": 4.17,
-          "key": "tse:2303",
-          "code": "2303"
+          "name": "台燿",
+          "weight": 4.58,
+          "key": "otc:6274",
+          "code": "6274"
+        },
+        {
+          "name": "力旺",
+          "weight": 3.73,
+          "key": "otc:3529",
+          "code": "3529"
         },
         {
           "name": "環球晶",
-          "weight": 4.03,
+          "weight": 3.58,
           "key": "otc:6488",
           "code": "6488"
         },
         {
-          "name": "聯亞",
-          "weight": 3.94,
-          "key": "otc:3081",
-          "code": "3081"
+          "name": "昇達科",
+          "weight": 3.38,
+          "key": "otc:3491",
+          "code": "3491"
         },
         {
-          "name": "力旺",
-          "weight": 3.79,
-          "key": "otc:3529",
-          "code": "3529"
+          "name": "聯電",
+          "weight": 3.38,
+          "key": "tse:2303",
+          "code": "2303"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 56.94,
+      "weight": 54.63,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
       "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACYT07-YT04"
     },
     {
       "name": "元大台灣高股息優質龍頭",
       "holdings": [
         {
-          "name": "環球晶",
-          "weight": 9.85,
-          "key": "otc:6488",
-          "code": "6488"
-        },
-        {
-          "name": "世界",
-          "weight": 9.17,
-          "key": "otc:5347",
-          "code": "5347"
-        },
-        {
-          "name": "聯電",
-          "weight": 9.0,
-          "key": "tse:2303",
-          "code": "2303"
-        },
-        {
-          "name": "中美晶",
-          "weight": 7.82,
-          "key": "otc:5483",
-          "code": "5483"
-        },
-        {
-          "name": "台積電",
-          "weight": 7.61,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
           "name": "聯發科",
-          "weight": 7.39,
+          "weight": 9.86,
           "key": "tse:2454",
           "code": "2454"
         },
         {
-          "name": "台勝科",
-          "weight": 5.04,
-          "key": "tse:3532",
-          "code": "3532"
+          "name": "世界",
+          "weight": 9.46,
+          "key": "otc:5347",
+          "code": "5347"
         },
         {
-          "name": "聯亞",
-          "weight": 4.7,
-          "key": "otc:3081",
-          "code": "3081"
+          "name": "台積電",
+          "weight": 8.47,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "環球晶",
+          "weight": 8.46,
+          "key": "otc:6488",
+          "code": "6488"
+        },
+        {
+          "name": "中美晶",
+          "weight": 7.74,
+          "key": "otc:5483",
+          "code": "5483"
         },
         {
           "name": "貿聯-KY",
-          "weight": 4.07,
+          "weight": 7.56,
           "key": "tse:3665",
           "code": "3665"
         },
         {
+          "name": "聯電",
+          "weight": 6.46,
+          "key": "tse:2303",
+          "code": "2303"
+        },
+        {
+          "name": "頎邦",
+          "weight": 3.78,
+          "key": "otc:6147",
+          "code": "6147"
+        },
+        {
           "name": "欣興",
-          "weight": 3.88,
+          "weight": 3.65,
           "key": "tse:3037",
           "code": "3037"
+        },
+        {
+          "name": "台勝科",
+          "weight": 3.48,
+          "key": "tse:3532",
+          "code": "3532"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 68.53,
+      "weight": 68.92,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
       "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACYT161-YT77"
     },
     {
@@ -148,70 +148,70 @@
       "holdings": [
         {
           "name": "台積電",
-          "weight": 8.08,
+          "weight": 9.57,
           "key": "tse:2330",
           "code": "2330"
         },
         {
-          "name": "大量",
-          "weight": 7.33,
-          "key": "tse:3167",
-          "code": "3167"
-        },
-        {
-          "name": "景碩",
-          "weight": 6.91,
-          "key": "tse:3189",
-          "code": "3189"
-        },
-        {
           "name": "旺矽",
-          "weight": 6.49,
+          "weight": 7.66,
           "key": "otc:6223",
           "code": "6223"
         },
         {
+          "name": "大量",
+          "weight": 6.31,
+          "key": "tse:3167",
+          "code": "3167"
+        },
+        {
           "name": "創意",
-          "weight": 6.23,
+          "weight": 5.74,
           "key": "tse:3443",
           "code": "3443"
         },
         {
+          "name": "奇鋐",
+          "weight": 5.63,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "景碩",
+          "weight": 5.4,
+          "key": "tse:3189",
+          "code": "3189"
+        },
+        {
           "name": "欣興",
-          "weight": 5.87,
+          "weight": 5.3,
           "key": "tse:3037",
           "code": "3037"
         },
         {
-          "name": "力積電",
-          "weight": 4.94,
-          "key": "tse:6770",
-          "code": "6770"
-        },
-        {
-          "name": "華邦電",
-          "weight": 4.02,
-          "key": "tse:2344",
-          "code": "2344"
-        },
-        {
-          "name": "光頡",
-          "weight": 3.75,
-          "key": "otc:3624",
-          "code": "3624"
+          "name": "健策",
+          "weight": 4.37,
+          "key": "tse:3653",
+          "code": "3653"
         },
         {
           "name": "台達電",
-          "weight": 3.66,
+          "weight": 4.02,
           "key": "tse:2308",
           "code": "2308"
+        },
+        {
+          "name": "金像電",
+          "weight": 3.81,
+          "key": "tse:2368",
+          "code": "2368"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 57.28,
+      "weight": 57.81,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
       "holdings_source": "https://b2bfundrwd.moneydj.com/w/wr/wr04.djhtm?a=ACTS18-ACTS18"
     },
     {
@@ -219,731 +219,400 @@
       "holdings": [
         {
           "name": "台積電",
-          "weight": 7.47,
+          "weight": 15.54,
           "key": "tse:2330",
           "code": "2330"
         },
         {
-          "name": "創意",
-          "weight": 6.72,
-          "key": "tse:3443",
-          "code": "3443"
-        },
-        {
           "name": "奇鋐",
-          "weight": 6.64,
+          "weight": 7.9,
           "key": "tse:3017",
           "code": "3017"
         },
         {
           "name": "旺矽",
-          "weight": 5.66,
+          "weight": 6.47,
           "key": "otc:6223",
           "code": "6223"
         },
         {
+          "name": "創意",
+          "weight": 4.67,
+          "key": "tse:3443",
+          "code": "3443"
+        },
+        {
           "name": "玉晶光",
-          "weight": 5.34,
+          "weight": 4.67,
           "key": "tse:3406",
           "code": "3406"
         },
         {
-          "name": "信驊",
-          "weight": 5.05,
-          "key": "otc:5274",
-          "code": "5274"
-        },
-        {
           "name": "臻鼎-KY",
-          "weight": 4.47,
+          "weight": 4.28,
           "key": "tse:4958",
           "code": "4958"
         },
         {
           "name": "大立光",
-          "weight": 3.71,
+          "weight": 3.82,
           "key": "tse:3008",
           "code": "3008"
         },
         {
-          "name": "景碩",
-          "weight": 3.71,
-          "key": "tse:3189",
-          "code": "3189"
-        },
-        {
           "name": "台光電",
-          "weight": 3.12,
+          "weight": 3.23,
           "key": "tse:2383",
           "code": "2383"
+        },
+        {
+          "name": "南亞",
+          "weight": 2.88,
+          "key": "tse:1303",
+          "code": "1303"
+        },
+        {
+          "name": "緯穎",
+          "weight": 2.81,
+          "key": "tse:6669",
+          "code": "6669"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 51.89,
+      "weight": 56.269999999999996,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
       "holdings_source": "https://feibbank.moneydj.com/w/wr/wr04.djhtm?a=ACDD01-DD01"
     },
     {
       "name": "安聯台灣科技",
       "holdings": [
         {
-          "name": "創意",
-          "weight": 7.88,
-          "key": "tse:3443",
-          "code": "3443"
-        },
-        {
           "name": "台積電",
-          "weight": 6.16,
+          "weight": 12.93,
           "key": "tse:2330",
           "code": "2330"
         },
         {
+          "name": "創意",
+          "weight": 6.7,
+          "key": "tse:3443",
+          "code": "3443"
+        },
+        {
           "name": "旺矽",
-          "weight": 5.6,
+          "weight": 6.17,
           "key": "otc:6223",
           "code": "6223"
         },
         {
-          "name": "欣興",
-          "weight": 5.44,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "金像電",
-          "weight": 4.86,
-          "key": "tse:2368",
-          "code": "2368"
+          "name": "聯發科",
+          "weight": 6.06,
+          "key": "tse:2454",
+          "code": "2454"
         },
         {
           "name": "奇鋐",
-          "weight": 4.65,
+          "weight": 5.55,
           "key": "tse:3017",
           "code": "3017"
         },
         {
-          "name": "南電",
-          "weight": 3.96,
-          "key": "tse:8046",
-          "code": "8046"
+          "name": "金像電",
+          "weight": 4.67,
+          "key": "tse:2368",
+          "code": "2368"
+        },
+        {
+          "name": "欣興",
+          "weight": 4.37,
+          "key": "tse:3037",
+          "code": "3037"
         },
         {
           "name": "台光電",
-          "weight": 3.5,
+          "weight": 3.53,
           "key": "tse:2383",
           "code": "2383"
         },
         {
-          "name": "聯電",
-          "weight": 3.36,
-          "key": "tse:2303",
-          "code": "2303"
+          "name": "南電",
+          "weight": 2.79,
+          "key": "tse:8046",
+          "code": "8046"
         },
         {
-          "name": "聯發科",
-          "weight": 3.06,
-          "key": "tse:2454",
-          "code": "2454"
+          "name": "精測",
+          "weight": 2.75,
+          "key": "otc:6510",
+          "code": "6510"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 48.47,
+      "weight": 55.519999999999996,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
       "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACDD04-DD03"
     },
     {
       "name": "安聯台灣智慧",
       "holdings": [
         {
+          "name": "台積電",
+          "weight": 15.21,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "奇鋐",
+          "weight": 8.07,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
           "name": "信驊",
-          "weight": 8.6,
+          "weight": 6.66,
           "key": "otc:5274",
           "code": "5274"
         },
         {
           "name": "景碩",
-          "weight": 7.51,
+          "weight": 6.06,
           "key": "tse:3189",
           "code": "3189"
         },
         {
-          "name": "台積電",
-          "weight": 6.09,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "欣興",
-          "weight": 6.08,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "奇鋐",
-          "weight": 5.81,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "台光電",
-          "weight": 4.14,
-          "key": "tse:2383",
-          "code": "2383"
-        },
-        {
-          "name": "旺矽",
-          "weight": 3.75,
-          "key": "otc:6223",
-          "code": "6223"
-        },
-        {
-          "name": "南電",
-          "weight": 3.55,
-          "key": "tse:8046",
-          "code": "8046"
-        },
-        {
-          "name": "川湖",
-          "weight": 3.54,
-          "key": "tse:2059",
-          "code": "2059"
-        },
-        {
-          "name": "南亞科",
-          "weight": 3.26,
-          "key": "tse:2408",
-          "code": "2408"
-        }
-      ],
-      "contribution": null,
-      "coverage": 0,
-      "weight": 52.33,
-      "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://pscnetsecrwd.moneydj.com/w/wr/wr04.djhtm?a=ACDD19-A210011A"
-    },
-    {
-      "name": "富邦首選",
-      "holdings": [
-        {
-          "name": "欣興",
-          "weight": 8.05,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "高力",
-          "weight": 7.91,
-          "key": "tse:8996",
-          "code": "8996"
-        },
-        {
           "name": "聯發科",
-          "weight": 7.71,
+          "weight": 4.94,
           "key": "tse:2454",
           "code": "2454"
         },
         {
-          "name": "南亞",
-          "weight": 6.99,
-          "key": "tse:1303",
-          "code": "1303"
-        },
-        {
-          "name": "奇鋐",
-          "weight": 6.91,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "台光電",
-          "weight": 6.75,
-          "key": "tse:2383",
-          "code": "2383"
-        },
-        {
-          "name": "藥華藥",
-          "weight": 6.72,
-          "key": "tse:6446",
-          "code": "6446"
-        },
-        {
           "name": "旺矽",
-          "weight": 6.66,
+          "weight": 4.63,
           "key": "otc:6223",
           "code": "6223"
         },
         {
-          "name": "川湖",
-          "weight": 6.33,
-          "key": "tse:2059",
-          "code": "2059"
+          "name": "台光電",
+          "weight": 4.0,
+          "key": "tse:2383",
+          "code": "2383"
         },
         {
-          "name": "南電",
-          "weight": 6.25,
-          "key": "tse:8046",
-          "code": "8046"
-        }
-      ],
-      "contribution": null,
-      "coverage": 0,
-      "weight": 70.28,
-      "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACJS25-JS14"
-    },
-    {
-      "name": "富邦上選",
-      "holdings": [
-        {
           "name": "創意",
-          "weight": 9.19,
+          "weight": 3.91,
           "key": "tse:3443",
           "code": "3443"
         },
         {
           "name": "欣興",
-          "weight": 8.61,
+          "weight": 3.72,
           "key": "tse:3037",
           "code": "3037"
-        },
-        {
-          "name": "南電",
-          "weight": 8.14,
-          "key": "tse:8046",
-          "code": "8046"
-        },
-        {
-          "name": "金像電",
-          "weight": 5.88,
-          "key": "tse:2368",
-          "code": "2368"
-        },
-        {
-          "name": "台積電",
-          "weight": 5.78,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "台光電",
-          "weight": 5.77,
-          "key": "tse:2383",
-          "code": "2383"
-        },
-        {
-          "name": "奇鋐",
-          "weight": 5.71,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "南亞",
-          "weight": 5.43,
-          "key": "tse:1303",
-          "code": "1303"
-        },
-        {
-          "name": "景碩",
-          "weight": 5.25,
-          "key": "tse:3189",
-          "code": "3189"
-        },
-        {
-          "name": "富世達",
-          "weight": 5.16,
-          "key": "tse:6805",
-          "code": "6805"
-        }
-      ],
-      "contribution": null,
-      "coverage": 0,
-      "weight": 64.92,
-      "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://b2bfundrwd.moneydj.com/w/wr/wr04.djhtm?a=ACJS03-ACJS03"
-    },
-    {
-      "name": "富邦新台商",
-      "holdings": [
-        {
-          "name": "創意",
-          "weight": 8.88,
-          "key": "tse:3443",
-          "code": "3443"
-        },
-        {
-          "name": "南電",
-          "weight": 7.24,
-          "key": "tse:8046",
-          "code": "8046"
-        },
-        {
-          "name": "欣興",
-          "weight": 6.44,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "南亞",
-          "weight": 5.85,
-          "key": "tse:1303",
-          "code": "1303"
-        },
-        {
-          "name": "台積電",
-          "weight": 5.39,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "奇鋐",
-          "weight": 5.26,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "金像電",
-          "weight": 5.15,
-          "key": "tse:2368",
-          "code": "2368"
-        },
-        {
-          "name": "台光電",
-          "weight": 5.14,
-          "key": "tse:2383",
-          "code": "2383"
-        },
-        {
-          "name": "景碩",
-          "weight": 4.85,
-          "key": "tse:3189",
-          "code": "3189"
-        },
-        {
-          "name": "高力",
-          "weight": 4.74,
-          "key": "tse:8996",
-          "code": "8996"
-        }
-      ],
-      "contribution": null,
-      "coverage": 0,
-      "weight": 58.94,
-      "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACJS13-JS09"
-    },
-    {
-      "name": "野村優質",
-      "holdings": [
-        {
-          "name": "健策",
-          "weight": 11.9,
-          "key": "tse:3653",
-          "code": "3653"
         },
         {
           "name": "川湖",
-          "weight": 11.01,
+          "weight": 3.7,
           "key": "tse:2059",
           "code": "2059"
-        },
-        {
-          "name": "台積電",
-          "weight": 8.01,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "欣興",
-          "weight": 7.88,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "台光電",
-          "weight": 7.53,
-          "key": "tse:2383",
-          "code": "2383"
-        },
-        {
-          "name": "聯發科",
-          "weight": 5.81,
-          "key": "tse:2454",
-          "code": "2454"
-        },
-        {
-          "name": "鴻勁",
-          "weight": 5.24,
-          "key": "tse:7769",
-          "code": "7769"
-        },
-        {
-          "name": "台達電",
-          "weight": 4.14,
-          "key": "tse:2308",
-          "code": "2308"
-        },
-        {
-          "name": "奇鋐",
-          "weight": 3.89,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "金像電",
-          "weight": 3.68,
-          "key": "tse:2368",
-          "code": "2368"
-        }
-      ],
-      "contribution": null,
-      "coverage": 0,
-      "weight": 69.09,
-      "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACIC01-CA01"
-    },
-    {
-      "name": "瀚亞高科技",
-      "holdings": [
-        {
-          "name": "奇鋐",
-          "weight": 7.19,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "欣興",
-          "weight": 7.05,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "台積電",
-          "weight": 6.84,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "台光電",
-          "weight": 6.79,
-          "key": "tse:2383",
-          "code": "2383"
-        },
-        {
-          "name": "緯創",
-          "weight": 6.19,
-          "key": "tse:3231",
-          "code": "3231"
-        },
-        {
-          "name": "聯發科",
-          "weight": 5.91,
-          "key": "tse:2454",
-          "code": "2454"
-        },
-        {
-          "name": "華新科",
-          "weight": 5.86,
-          "key": "tse:2492",
-          "code": "2492"
-        },
-        {
-          "name": "台燿",
-          "weight": 5.42,
-          "key": "otc:6274",
-          "code": "6274"
-        },
-        {
-          "name": "光寶科",
-          "weight": 4.99,
-          "key": "tse:2301",
-          "code": "2301"
-        },
-        {
-          "name": "聯亞",
-          "weight": 4.66,
-          "key": "otc:3081",
-          "code": "3081"
         }
       ],
       "contribution": null,
       "coverage": 0,
       "weight": 60.9,
       "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACCP03-PC06"
+      "month": "2026-11",
+      "holdings_source": "https://pscnetsecrwd.moneydj.com/w/wr/wr04.djhtm?a=ACDD19-A210011A"
     },
     {
-      "name": "統一全天候",
+      "name": "富邦首選",
       "holdings": [
         {
-          "name": "欣興",
-          "weight": 9.0,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "台積電",
-          "weight": 8.37,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "奇鋐",
-          "weight": 7.79,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "南亞",
-          "weight": 6.73,
-          "key": "tse:1303",
-          "code": "1303"
-        },
-        {
-          "name": "台光電",
-          "weight": 5.0,
-          "key": "tse:2383",
-          "code": "2383"
-        },
-        {
-          "name": "創意",
-          "weight": 4.9,
-          "key": "tse:3443",
-          "code": "3443"
-        },
-        {
-          "name": "南電",
-          "weight": 4.71,
-          "key": "tse:8046",
-          "code": "8046"
-        },
-        {
-          "name": "國巨*",
-          "weight": 4.41,
-          "key": "tse:2327",
-          "code": "2327"
-        },
-        {
-          "name": "信驊",
-          "weight": 3.81,
-          "key": "otc:5274",
-          "code": "5274"
-        },
-        {
-          "name": "台達電",
-          "weight": 3.5,
-          "key": "tse:2308",
-          "code": "2308"
-        }
-      ],
-      "contribution": null,
-      "coverage": 0,
-      "weight": 58.22,
-      "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://nextbank.moneydj.com/w/wr/wr04.djhtm?a=ACPS01-AUP0002"
-    },
-    {
-      "name": "統一奔騰",
-      "holdings": [
-        {
-          "name": "台積電",
-          "weight": 9.69,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "健策",
-          "weight": 9.3,
-          "key": "tse:3653",
-          "code": "3653"
-        },
-        {
-          "name": "奇鋐",
-          "weight": 8.28,
-          "key": "tse:3017",
-          "code": "3017"
-        },
-        {
-          "name": "欣興",
-          "weight": 7.79,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "台光電",
-          "weight": 7.45,
-          "key": "tse:2383",
-          "code": "2383"
+          "name": "藥華藥",
+          "weight": 8.03,
+          "key": "tse:6446",
+          "code": "6446"
         },
         {
           "name": "聯發科",
-          "weight": 7.21,
+          "weight": 7.94,
           "key": "tse:2454",
           "code": "2454"
         },
         {
-          "name": "旺矽",
-          "weight": 5.43,
-          "key": "otc:6223",
-          "code": "6223"
+          "name": "南亞",
+          "weight": 7.13,
+          "key": "tse:1303",
+          "code": "1303"
         },
         {
-          "name": "創意",
-          "weight": 4.78,
-          "key": "tse:3443",
-          "code": "3443"
+          "name": "奇鋐",
+          "weight": 6.93,
+          "key": "tse:3017",
+          "code": "3017"
         },
         {
-          "name": "南電",
-          "weight": 4.32,
-          "key": "tse:8046",
-          "code": "8046"
+          "name": "欣興",
+          "weight": 6.73,
+          "key": "tse:3037",
+          "code": "3037"
         },
         {
-          "name": "台燿",
-          "weight": 4.17,
-          "key": "otc:6274",
-          "code": "6274"
-        }
-      ],
-      "contribution": null,
-      "coverage": 0,
-      "weight": 68.42,
-      "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://pscnetsecrwd.moneydj.com/w/wr/wr04.djhtm?a=ACPS10-A010008"
-    },
-    {
-      "name": "統一黑馬",
-      "holdings": [
-        {
-          "name": "創意",
-          "weight": 7.69,
-          "key": "tse:3443",
-          "code": "3443"
+          "name": "台光電",
+          "weight": 6.67,
+          "key": "tse:2383",
+          "code": "2383"
         },
         {
           "name": "台積電",
-          "weight": 6.32,
+          "weight": 6.63,
           "key": "tse:2330",
           "code": "2330"
         },
         {
+          "name": "高力",
+          "weight": 6.49,
+          "key": "tse:8996",
+          "code": "8996"
+        },
+        {
+          "name": "旺矽",
+          "weight": 5.95,
+          "key": "otc:6223",
+          "code": "6223"
+        },
+        {
+          "name": "貿聯-KY",
+          "weight": 4.75,
+          "key": "tse:3665",
+          "code": "3665"
+        }
+      ],
+      "contribution": null,
+      "coverage": 0,
+      "weight": 67.25,
+      "warning": null,
+      "month": "2026-11",
+      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACJS25-JS14"
+    },
+    {
+      "name": "富邦上選",
+      "holdings": [
+        {
+          "name": "台積電",
+          "weight": 8.77,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "創意",
+          "weight": 8.55,
+          "key": "tse:3443",
+          "code": "3443"
+        },
+        {
+          "name": "欣興",
+          "weight": 7.84,
+          "key": "tse:3037",
+          "code": "3037"
+        },
+        {
+          "name": "金像電",
+          "weight": 7.5,
+          "key": "tse:2368",
+          "code": "2368"
+        },
+        {
           "name": "奇鋐",
-          "weight": 5.38,
+          "weight": 7.18,
           "key": "tse:3017",
           "code": "3017"
+        },
+        {
+          "name": "南電",
+          "weight": 6.5,
+          "key": "tse:8046",
+          "code": "8046"
+        },
+        {
+          "name": "台光電",
+          "weight": 6.36,
+          "key": "tse:2383",
+          "code": "2383"
+        },
+        {
+          "name": "南亞",
+          "weight": 6.04,
+          "key": "tse:1303",
+          "code": "1303"
+        },
+        {
+          "name": "富世達",
+          "weight": 4.89,
+          "key": "tse:6805",
+          "code": "6805"
+        },
+        {
+          "name": "聯發科",
+          "weight": 4.33,
+          "key": "tse:2454",
+          "code": "2454"
+        }
+      ],
+      "contribution": null,
+      "coverage": 0,
+      "weight": 67.96,
+      "warning": null,
+      "month": "2026-11",
+      "holdings_source": "https://b2bfundrwd.moneydj.com/w/wr/wr04.djhtm?a=ACJS03-ACJS03"
+    },
+    {
+      "name": "富邦新台商",
+      "holdings": [
+        {
+          "name": "台積電",
+          "weight": 8.35,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "創意",
+          "weight": 7.56,
+          "key": "tse:3443",
+          "code": "3443"
+        },
+        {
+          "name": "奇鋐",
+          "weight": 6.89,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "金像電",
+          "weight": 6.79,
+          "key": "tse:2368",
+          "code": "2368"
+        },
+        {
+          "name": "南亞",
+          "weight": 6.22,
+          "key": "tse:1303",
+          "code": "1303"
+        },
+        {
+          "name": "南電",
+          "weight": 5.88,
+          "key": "tse:8046",
+          "code": "8046"
+        },
+        {
+          "name": "台光電",
+          "weight": 5.88,
+          "key": "tse:2383",
+          "code": "2383"
         },
         {
           "name": "欣興",
@@ -952,123 +621,259 @@
           "code": "3037"
         },
         {
-          "name": "南電",
-          "weight": 5.22,
-          "key": "tse:8046",
-          "code": "8046"
+          "name": "旺矽",
+          "weight": 5.08,
+          "key": "otc:6223",
+          "code": "6223"
         },
         {
-          "name": "緯穎",
-          "weight": 4.81,
-          "key": "tse:6669",
-          "code": "6669"
-        },
-        {
-          "name": "景碩",
-          "weight": 4.65,
-          "key": "tse:3189",
-          "code": "3189"
-        },
-        {
-          "name": "南亞",
-          "weight": 4.48,
-          "key": "tse:1303",
-          "code": "1303"
-        },
-        {
-          "name": "富世達",
-          "weight": 4.45,
-          "key": "tse:6805",
-          "code": "6805"
-        },
-        {
-          "name": "台光電",
-          "weight": 4.36,
-          "key": "tse:2383",
-          "code": "2383"
+          "name": "高力",
+          "weight": 4.23,
+          "key": "tse:8996",
+          "code": "8996"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 52.730000000000004,
+      "weight": 62.25,
       "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://bokfund.moneydj.com/w/wr/wr04.djhtm?a=ACPS02-6703"
+      "month": "2026-11",
+      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACJS13-JS09"
     },
     {
-      "name": "野村鴻運",
+      "name": "野村優質",
       "holdings": [
         {
           "name": "健策",
-          "weight": 9.46,
+          "weight": 10.57,
           "key": "tse:3653",
           "code": "3653"
         },
         {
+          "name": "川湖",
+          "weight": 9.33,
+          "key": "tse:2059",
+          "code": "2059"
+        },
+        {
           "name": "台光電",
-          "weight": 6.55,
+          "weight": 8.42,
           "key": "tse:2383",
           "code": "2383"
         },
         {
           "name": "台積電",
-          "weight": 6.31,
+          "weight": 8.29,
           "key": "tse:2330",
           "code": "2330"
         },
         {
-          "name": "欣興",
-          "weight": 6.25,
-          "key": "tse:3037",
-          "code": "3037"
-        },
-        {
-          "name": "川湖",
-          "weight": 5.99,
-          "key": "tse:2059",
-          "code": "2059"
-        },
-        {
-          "name": "聯發科",
-          "weight": 5.54,
-          "key": "tse:2454",
-          "code": "2454"
-        },
-        {
           "name": "奇鋐",
-          "weight": 5.36,
+          "weight": 6.68,
           "key": "tse:3017",
           "code": "3017"
         },
         {
-          "name": "聯亞",
-          "weight": 4.57,
-          "key": "otc:3081",
-          "code": "3081"
+          "name": "聯發科",
+          "weight": 6.38,
+          "key": "tse:2454",
+          "code": "2454"
         },
         {
-          "name": "大立光",
-          "weight": 4.37,
-          "key": "tse:3008",
-          "code": "3008"
+          "name": "欣興",
+          "weight": 6.09,
+          "key": "tse:3037",
+          "code": "3037"
+        },
+        {
+          "name": "台達電",
+          "weight": 4.82,
+          "key": "tse:2308",
+          "code": "2308"
         },
         {
           "name": "金像電",
-          "weight": 4.16,
+          "weight": 3.96,
           "key": "tse:2368",
           "code": "2368"
+        },
+        {
+          "name": "鴻勁",
+          "weight": 3.83,
+          "key": "tse:7769",
+          "code": "7769"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 58.56,
+      "weight": 68.37,
       "warning": null,
-      "month": "2026-10",
-      "holdings_source": "https://feibbank.moneydj.com/w/wr/wr04.djhtm?a=AC0001-IN25"
+      "month": "2026-11",
+      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACIC01-CA01"
     },
     {
-      "name": "野村成長",
+      "name": "瀚亞高科技",
       "holdings": [
+        {
+          "name": "奇鋐",
+          "weight": 8.18,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "台積電",
+          "weight": 7.68,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "聯發科",
+          "weight": 7.03,
+          "key": "tse:2454",
+          "code": "2454"
+        },
+        {
+          "name": "台光電",
+          "weight": 6.72,
+          "key": "tse:2383",
+          "code": "2383"
+        },
+        {
+          "name": "緯創",
+          "weight": 6.57,
+          "key": "tse:3231",
+          "code": "3231"
+        },
+        {
+          "name": "欣興",
+          "weight": 5.9,
+          "key": "tse:3037",
+          "code": "3037"
+        },
+        {
+          "name": "台達電",
+          "weight": 5.12,
+          "key": "tse:2308",
+          "code": "2308"
+        },
+        {
+          "name": "光寶科",
+          "weight": 5.09,
+          "key": "tse:2301",
+          "code": "2301"
+        },
+        {
+          "name": "華碩",
+          "weight": 4.81,
+          "key": "tse:2357",
+          "code": "2357"
+        },
+        {
+          "name": "智邦",
+          "weight": 4.21,
+          "key": "tse:2345",
+          "code": "2345"
+        }
+      ],
+      "contribution": null,
+      "coverage": 0,
+      "weight": 61.31,
+      "warning": null,
+      "month": "2026-11",
+      "holdings_source": "https://yuantabank.moneydj.com/w/wr/wr04.djhtm?a=ACCP03-PC06"
+    },
+    {
+      "name": "統一全天候",
+      "holdings": [
+        {
+          "name": "台積電",
+          "weight": 9.49,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "奇鋐",
+          "weight": 8.57,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "欣興",
+          "weight": 7.61,
+          "key": "tse:3037",
+          "code": "3037"
+        },
+        {
+          "name": "聯發科",
+          "weight": 7.05,
+          "key": "tse:2454",
+          "code": "2454"
+        },
+        {
+          "name": "南亞",
+          "weight": 6.94,
+          "key": "tse:1303",
+          "code": "1303"
+        },
+        {
+          "name": "台光電",
+          "weight": 6.5,
+          "key": "tse:2383",
+          "code": "2383"
+        },
+        {
+          "name": "金像電",
+          "weight": 5.15,
+          "key": "tse:2368",
+          "code": "2368"
+        },
+        {
+          "name": "創意",
+          "weight": 4.94,
+          "key": "tse:3443",
+          "code": "3443"
+        },
+        {
+          "name": "日月光投控",
+          "weight": 4.86,
+          "key": "tse:3711",
+          "code": "3711"
+        },
+        {
+          "name": "旺矽",
+          "weight": 4.09,
+          "key": "otc:6223",
+          "code": "6223"
+        }
+      ],
+      "contribution": null,
+      "coverage": 0,
+      "weight": 65.2,
+      "warning": null,
+      "month": "2026-11",
+      "holdings_source": "https://nextbank.moneydj.com/w/wr/wr04.djhtm?a=ACPS01-AUP0002"
+    },
+    {
+      "name": "統一奔騰",
+      "holdings": [
+        {
+          "name": "台積電",
+          "weight": 11.49,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "奇鋐",
+          "weight": 9.67,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "聯發科",
+          "weight": 8.93,
+          "key": "tse:2454",
+          "code": "2454"
+        },
         {
           "name": "健策",
           "weight": 8.44,
@@ -1076,318 +881,514 @@
           "code": "3653"
         },
         {
-          "name": "川湖",
-          "weight": 7.13,
-          "key": "tse:2059",
-          "code": "2059"
-        },
-        {
           "name": "台光電",
-          "weight": 6.95,
+          "weight": 6.84,
           "key": "tse:2383",
           "code": "2383"
         },
         {
           "name": "欣興",
-          "weight": 6.21,
+          "weight": 6.15,
           "key": "tse:3037",
           "code": "3037"
         },
         {
-          "name": "台積電",
-          "weight": 6.17,
-          "key": "tse:2330",
-          "code": "2330"
-        },
-        {
-          "name": "聯發科",
-          "weight": 5.27,
-          "key": "tse:2454",
-          "code": "2454"
-        },
-        {
-          "name": "南電",
-          "weight": 4.48,
-          "key": "tse:8046",
-          "code": "8046"
-        },
-        {
           "name": "旺矽",
-          "weight": 3.91,
+          "weight": 5.99,
           "key": "otc:6223",
           "code": "6223"
         },
         {
+          "name": "智邦",
+          "weight": 5.16,
+          "key": "tse:2345",
+          "code": "2345"
+        },
+        {
           "name": "金像電",
-          "weight": 3.83,
+          "weight": 4.65,
           "key": "tse:2368",
           "code": "2368"
         },
         {
-          "name": "鴻勁",
-          "weight": 3.36,
-          "key": "tse:7769",
-          "code": "7769"
+          "name": "創意",
+          "weight": 4.62,
+          "key": "tse:3443",
+          "code": "3443"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 55.75,
+      "weight": 71.94,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
+      "holdings_source": "https://pscnetsecrwd.moneydj.com/w/wr/wr04.djhtm?a=ACPS10-A010008"
+    },
+    {
+      "name": "統一黑馬",
+      "holdings": [
+        {
+          "name": "台積電",
+          "weight": 7.76,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "奇鋐",
+          "weight": 7.09,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "金像電",
+          "weight": 5.98,
+          "key": "tse:2368",
+          "code": "2368"
+        },
+        {
+          "name": "台光電",
+          "weight": 5.85,
+          "key": "tse:2383",
+          "code": "2383"
+        },
+        {
+          "name": "聯發科",
+          "weight": 5.72,
+          "key": "tse:2454",
+          "code": "2454"
+        },
+        {
+          "name": "世芯-KY",
+          "weight": 5.08,
+          "key": "tse:3661",
+          "code": "3661"
+        },
+        {
+          "name": "南亞",
+          "weight": 5.02,
+          "key": "tse:1303",
+          "code": "1303"
+        },
+        {
+          "name": "富世達",
+          "weight": 4.54,
+          "key": "tse:6805",
+          "code": "6805"
+        },
+        {
+          "name": "欣興",
+          "weight": 4.48,
+          "key": "tse:3037",
+          "code": "3037"
+        },
+        {
+          "name": "日月光投控",
+          "weight": 4.03,
+          "key": "tse:3711",
+          "code": "3711"
+        }
+      ],
+      "contribution": null,
+      "coverage": 0,
+      "weight": 55.55,
+      "warning": null,
+      "month": "2026-11",
+      "holdings_source": "https://bokfund.moneydj.com/w/wr/wr04.djhtm?a=ACPS02-6703"
+    },
+    {
+      "name": "野村鴻運",
+      "holdings": [
+        {
+          "name": "健策",
+          "weight": 8.89,
+          "key": "tse:3653",
+          "code": "3653"
+        },
+        {
+          "name": "台光電",
+          "weight": 7.95,
+          "key": "tse:2383",
+          "code": "2383"
+        },
+        {
+          "name": "聯發科",
+          "weight": 7.41,
+          "key": "tse:2454",
+          "code": "2454"
+        },
+        {
+          "name": "台積電",
+          "weight": 6.91,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "川湖",
+          "weight": 6.13,
+          "key": "tse:2059",
+          "code": "2059"
+        },
+        {
+          "name": "奇鋐",
+          "weight": 5.95,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "欣興",
+          "weight": 5.86,
+          "key": "tse:3037",
+          "code": "3037"
+        },
+        {
+          "name": "南亞",
+          "weight": 4.87,
+          "key": "tse:1303",
+          "code": "1303"
+        },
+        {
+          "name": "金像電",
+          "weight": 4.74,
+          "key": "tse:2368",
+          "code": "2368"
+        },
+        {
+          "name": "旺矽",
+          "weight": 4.27,
+          "key": "otc:6223",
+          "code": "6223"
+        }
+      ],
+      "contribution": null,
+      "coverage": 0,
+      "weight": 62.980000000000004,
+      "warning": null,
+      "month": "2026-11",
+      "holdings_source": "https://feibbank.moneydj.com/w/wr/wr04.djhtm?a=AC0001-IN25"
+    },
+    {
+      "name": "野村成長",
+      "holdings": [
+        {
+          "name": "健策",
+          "weight": 8.15,
+          "key": "tse:3653",
+          "code": "3653"
+        },
+        {
+          "name": "台光電",
+          "weight": 7.41,
+          "key": "tse:2383",
+          "code": "2383"
+        },
+        {
+          "name": "台積電",
+          "weight": 6.98,
+          "key": "tse:2330",
+          "code": "2330"
+        },
+        {
+          "name": "川湖",
+          "weight": 6.66,
+          "key": "tse:2059",
+          "code": "2059"
+        },
+        {
+          "name": "聯發科",
+          "weight": 6.42,
+          "key": "tse:2454",
+          "code": "2454"
+        },
+        {
+          "name": "欣興",
+          "weight": 5.22,
+          "key": "tse:3037",
+          "code": "3037"
+        },
+        {
+          "name": "奇鋐",
+          "weight": 4.87,
+          "key": "tse:3017",
+          "code": "3017"
+        },
+        {
+          "name": "金像電",
+          "weight": 4.48,
+          "key": "tse:2368",
+          "code": "2368"
+        },
+        {
+          "name": "旺矽",
+          "weight": 4.29,
+          "key": "otc:6223",
+          "code": "6223"
+        },
+        {
+          "name": "台達電",
+          "weight": 3.74,
+          "key": "tse:2308",
+          "code": "2308"
+        }
+      ],
+      "contribution": null,
+      "coverage": 0,
+      "weight": 58.22,
+      "warning": null,
+      "month": "2026-11",
       "holdings_source": "https://tbb.moneydj.com/mobile/a4.aspx?a=ACIC04-5003"
     },
     {
       "name": "野村高科技",
       "holdings": [
         {
-          "name": "聯茂",
-          "weight": 8.41,
-          "key": "tse:6213",
-          "code": "6213"
+          "name": "台光電",
+          "weight": 8.63,
+          "key": "tse:2383",
+          "code": "2383"
         },
         {
           "name": "南亞",
-          "weight": 7.28,
+          "weight": 7.78,
           "key": "tse:1303",
           "code": "1303"
         },
         {
+          "name": "聯茂",
+          "weight": 7.34,
+          "key": "tse:6213",
+          "code": "6213"
+        },
+        {
           "name": "川湖",
-          "weight": 5.65,
+          "weight": 5.44,
           "key": "tse:2059",
           "code": "2059"
         },
         {
-          "name": "禾伸堂",
-          "weight": 5.54,
-          "key": "tse:3026",
-          "code": "3026"
-        },
-        {
-          "name": "文曄",
-          "weight": 4.89,
-          "key": "tse:3036",
-          "code": "3036"
-        },
-        {
           "name": "大立光",
-          "weight": 4.59,
+          "weight": 4.74,
           "key": "tse:3008",
           "code": "3008"
         },
         {
-          "name": "南亞科",
-          "weight": 3.42,
-          "key": "tse:2408",
-          "code": "2408"
-        },
-        {
-          "name": "光聖",
-          "weight": 3.39,
-          "key": "tse:6442",
-          "code": "6442"
-        },
-        {
           "name": "台積電",
-          "weight": 3.34,
+          "weight": 3.92,
           "key": "tse:2330",
           "code": "2330"
         },
         {
-          "name": "台光電",
-          "weight": 3.27,
-          "key": "tse:2383",
-          "code": "2383"
+          "name": "華通",
+          "weight": 3.79,
+          "key": "tse:2313",
+          "code": "2313"
+        },
+        {
+          "name": "健鼎",
+          "weight": 3.58,
+          "key": "tse:3044",
+          "code": "3044"
+        },
+        {
+          "name": "光聖",
+          "weight": 3.5,
+          "key": "tse:6442",
+          "code": "6442"
+        },
+        {
+          "name": "精測",
+          "weight": 2.83,
+          "key": "otc:6510",
+          "code": "6510"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 49.78,
+      "weight": 51.550000000000004,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
       "holdings_source": "https://pscnetsecrwd.moneydj.com/w/wr/wr04.djhtm?a=ACKH19-A080024"
     },
     {
       "name": "野村e科技",
       "holdings": [
         {
-          "name": "聯茂",
-          "weight": 8.21,
-          "key": "tse:6213",
-          "code": "6213"
-        },
-        {
-          "name": "南亞",
-          "weight": 7.07,
-          "key": "tse:1303",
-          "code": "1303"
-        },
-        {
-          "name": "川湖",
-          "weight": 5.65,
-          "key": "tse:2059",
-          "code": "2059"
-        },
-        {
-          "name": "禾伸堂",
-          "weight": 5.48,
-          "key": "tse:3026",
-          "code": "3026"
-        },
-        {
-          "name": "大立光",
-          "weight": 4.42,
-          "key": "tse:3008",
-          "code": "3008"
-        },
-        {
-          "name": "文曄",
-          "weight": 4.24,
-          "key": "tse:3036",
-          "code": "3036"
-        },
-        {
           "name": "台光電",
-          "weight": 4.2,
+          "weight": 8.42,
           "key": "tse:2383",
           "code": "2383"
         },
         {
-          "name": "南亞科",
-          "weight": 3.57,
-          "key": "tse:2408",
-          "code": "2408"
+          "name": "南亞",
+          "weight": 7.94,
+          "key": "tse:1303",
+          "code": "1303"
+        },
+        {
+          "name": "聯茂",
+          "weight": 7.72,
+          "key": "tse:6213",
+          "code": "6213"
+        },
+        {
+          "name": "川湖",
+          "weight": 5.72,
+          "key": "tse:2059",
+          "code": "2059"
+        },
+        {
+          "name": "大立光",
+          "weight": 4.8,
+          "key": "tse:3008",
+          "code": "3008"
         },
         {
           "name": "台積電",
-          "weight": 3.41,
+          "weight": 4.21,
           "key": "tse:2330",
           "code": "2330"
         },
         {
+          "name": "華通",
+          "weight": 4.07,
+          "key": "tse:2313",
+          "code": "2313"
+        },
+        {
           "name": "光聖",
-          "weight": 3.23,
+          "weight": 3.51,
           "key": "tse:6442",
           "code": "6442"
+        },
+        {
+          "name": "健鼎",
+          "weight": 3.48,
+          "key": "tse:3044",
+          "code": "3044"
+        },
+        {
+          "name": "金像電",
+          "weight": 3.43,
+          "key": "tse:2368",
+          "code": "2368"
         }
       ],
       "contribution": null,
       "coverage": 0,
-      "weight": 49.480000000000004,
+      "weight": 53.3,
       "warning": null,
-      "month": "2026-10",
+      "month": "2026-11",
       "holdings_source": "https://kgiweb.moneydj.com/w/wr/wr04.djhtm?a=ACIC06-0118%40WM"
     }
   ],
   "holdings_check": {
-    "day": "2026-12-14",
-    "checked_at": "2026-12-14T09:13:42.871215+08:00",
+    "day": "2026-12-15",
+    "checked_at": "2026-12-15T09:15:16.373981+08:00",
     "results": [
       {
         "name": "元大店頭",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "元大台灣高股息優質龍頭",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "新光大三通",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "安聯台灣大壩",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "安聯台灣科技",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "安聯台灣智慧",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "富邦首選",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "富邦上選",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "富邦新台商",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "野村優質",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "瀚亞高科技",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "統一全天候",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "統一奔騰",
-        "status": "failed",
-        "reason": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "status": "changed",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "統一黑馬",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "野村鴻運",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "野村成長",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "野村高科技",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       },
       {
         "name": "野村e科技",
-        "status": "unchanged",
+        "status": "changed",
         "previous_count": 10,
         "current_count": 10
       }
