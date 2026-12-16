@@ -1281,43 +1281,50 @@
     }
   ],
   "holdings_check": {
-    "day": "2026-12-16",
-    "checked_at": "2026-12-16T04:08:23.735988+08:00",
+    "day": "2026-12-17",
+    "checked_at": "2026-12-17T00:58:32.288131+08:00",
     "results": [
       {
         "name": "元大店頭",
-        "status": "failed",
-        "reason": "Unresolved stock: 中美晶"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "元大台灣高股息優質龍頭",
-        "status": "failed",
-        "reason": "Unresolved stock: 世界"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "新光大三通",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "安聯台灣大壩",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "安聯台灣科技",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "安聯台灣智慧",
-        "status": "failed",
-        "reason": "Unresolved stock: 信驊"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "富邦首選",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "富邦上選",
@@ -1327,8 +1334,9 @@
       },
       {
         "name": "富邦新台商",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "野村優質",
@@ -1344,13 +1352,15 @@
       },
       {
         "name": "統一全天候",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "統一奔騰",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "統一黑馬",
@@ -1360,18 +1370,21 @@
       },
       {
         "name": "野村鴻運",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "野村成長",
-        "status": "failed",
-        "reason": "Unresolved stock: 旺矽"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "野村高科技",
-        "status": "failed",
-        "reason": "Unresolved stock: 精測"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "野村e科技",
