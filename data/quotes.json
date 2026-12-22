@@ -14,24 +14,24 @@
       "previous_close": 118.5,
       "change": -0.42194092827003704,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "otc:5483": {
       "price": 147.5,
       "previous_close": 150.0,
       "change": -1.6666666666666718,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "otc:5274": {
       "price": 11800.0,
       "previous_close": 11885.0,
       "change": -0.7151872107698742,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "tse:3653": {
       "price": 4945.0,
@@ -78,8 +78,8 @@
       "previous_close": 3815.0,
       "change": 5.504587155963292,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "tse:8046": {
       "price": 494.0,
@@ -126,8 +126,8 @@
       "previous_close": 589.0,
       "change": -4.0747028862478825,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "tse:2308": {
       "price": 1060.0,
@@ -190,16 +190,16 @@
       "previous_close": 3465.0,
       "change": -4.906204906204903,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "otc:3491": {
       "price": 1620.0,
       "previous_close": 1600.0,
       "change": 1.2499999999999956,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "tse:3189": {
       "price": 393.5,
@@ -230,8 +230,8 @@
       "previous_close": 569.0,
       "change": -3.3391915641476255,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "tse:3406": {
       "price": 710.0,
@@ -254,8 +254,8 @@
       "previous_close": 2000.0,
       "change": -4.749999999999998,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "tse:6669": {
       "price": 1625.0,
@@ -350,8 +350,8 @@
       "previous_close": 139.0,
       "change": -0.7194244604316502,
       "timestamp": "2026-12-22T13:30:00+08:00",
-      "source": "nStock",
-      "time_kind": "page_update"
+      "source": "TPEx OpenAPI",
+      "time_kind": "official_close"
     },
     "tse:7769": {
       "price": 2635.0,
@@ -362,6 +362,6 @@
       "time_kind": "page_update"
     }
   },
-  "revision": 1,
-  "generated_at": "2026-12-22T15:30:13.798225+08:00"
+  "revision": 2,
+  "generated_at": "2026-12-22T21:48:10.220940+08:00"
 }
