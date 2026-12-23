@@ -1281,8 +1281,8 @@
     }
   ],
   "holdings_check": {
-    "day": "2026-12-22",
-    "checked_at": "2026-12-22T15:27:11.925549+08:00",
+    "day": "2026-12-23",
+    "checked_at": "2026-12-23T14:58:50.027528+08:00",
     "results": [
       {
         "name": "元大店頭",
@@ -1352,8 +1352,9 @@
       },
       {
         "name": "統一全天候",
-        "status": "failed",
-        "reason": "HTTPSConnectionPool(host='nextbank.moneydj.com', port=443): Read timed out. (read timeout=20)"
+        "status": "unchanged",
+        "previous_count": 10,
+        "current_count": 10
       },
       {
         "name": "統一奔騰",
